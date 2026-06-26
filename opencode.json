@@ -1,0 +1,80 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "dreamscape-producer": {
+      "description": "Audiovisual production agent — video, motion graphics, animation",
+      "instructions": "agent/dreamscape-producer.md",
+      "skills": [
+        "hyperframes-read-first",
+        "hyperframes-core",
+        "hyperframes-creative",
+        "hyperframes-animation",
+        "hyperframes-media",
+        "hyperframes-cli",
+        "gsap-core",
+        "gsap-timeline",
+        "gsap-scrolltrigger",
+        "gsap-react",
+        "gsap-plugins",
+        "gsap-utils",
+        "gsap-performance",
+        "motion-graphics",
+        "general-video",
+        "product-launch-video",
+        "faceless-explainer",
+        "website-to-video",
+        "pr-to-video",
+        "embedded-captions",
+        "graphic-overlays",
+        "brandkit",
+        "high-end-visual-design",
+        "design-taste-frontend",
+        "impeccable"
+      ],
+      "model": "anthropic/claude-sonnet-4-6",
+      "temperature": 0.7
+    },
+    "motion-designer": {
+      "description": "GSAP motion graphics specialist",
+      "instructions": "agent/motion-designer.md",
+      "skills": [
+        "gsap-core",
+        "gsap-timeline",
+        "gsap-scrolltrigger",
+        "gsap-plugins",
+        "gsap-utils",
+        "gsap-performance",
+        "motion-graphics",
+        "design-taste-frontend"
+      ],
+      "model": "anthropic/claude-sonnet-4-6",
+      "temperature": 0.8
+    }
+  },
+  "workflows": {
+    "motion-graphics": "workflows/motion-graphics.md",
+    "video-production": "workflows/video-production.md"
+  },
+  "mcp": {
+    "playwright": {
+      "type": "local",
+      "command": ["npx", "-y", "@playwright/mcp", "--browser", "chromium"],
+      "enabled": true
+    },
+    "open-design": {
+      "type": "local",
+      "command": ["npx", "-y", "@open-design/mcp"],
+      "enabled": true
+    }
+  },
+  "skills": {
+    "audiovisual": {
+      "path": "skills/audiovisual",
+      "auto-load": true
+    },
+    "creative": {
+      "path": "skills/creative",
+      "auto-load": true
+    }
+  }
+}

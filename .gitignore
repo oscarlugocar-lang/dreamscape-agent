@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+*.mp4
+*.webm
+*.mov
+*.zip
+.env
+.env.local
+.opencode/
+hyperframes/
+renders/
+.DS_Store
+Thumbs.db
