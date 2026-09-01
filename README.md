@@ -21,7 +21,7 @@ npx opencode init dreamscape-agent
 cd dreamscape-agent
 
 # Install the agent
-git clone https://github.com/dreamscape-studio/dreamscape-agent.git .
+git clone https://github.com/oscarlugocar-lang/dreamscape-agent.git .
 # or copy the agent/ directory to your .opencode/ folder
 ```
 
